@@ -1,4 +1,4 @@
-# Laya VTC — Site vitrine pour chauffeur VTC éco-responsable
+# VTC — Site vitrine pour chauffeur VTC éco-responsable
 
 Site one-page, responsive, en HTML/CSS/JS pur (aucune dépendance, aucun build).
 
